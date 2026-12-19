@@ -4,175 +4,264 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Omar &amp; Yasmeen · Engagement</title>
-<meta name="description" content="Join us to celebrate the engagement of Omar &amp; Yasmeen">
+<meta name="description" content="Join us to celebrate the engagement of Omar &amp; Yasmeen · Friday 25 December 2026">
 <meta property="og:title" content="Omar &amp; Yasmeen · Engagement Party">
-<meta property="og:description" content="Join us to celebrate the engagement of Omar &amp; Yasmeen">
+<meta property="og:description" content="Friday, 25 December 2026 · 2–5 PM · The Businessmen's Club">
 <meta property="og:image" content="https://mennaolama1.github.io/omar-yasmeen/og.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#faf6f0">
-<link rel="icon" href="f-bl-rose.webp">
+<link rel="icon" href="img/bl-rose.webp">
+<link rel="apple-touch-icon" href="img/rose-blush.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+SC:wght@500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="garland.webp">
 <style>
-  :root{
-    --ink:#5b3a28; --ink-soft:#7a5642; --wine:#8a3b45;
-    --paper:#faf6f0; --blush:#f4dccf;
-  }
+  :root{ --ink:#5b3a28; --ink-soft:#7d5a46; --wine:#8a3b45; --paper:#faf6f0; --blush:#f4dccf; }
   *{box-sizing:border-box;margin:0;padding:0}
   html{background:var(--paper)}
   body{min-height:100svh;font-family:"Cormorant Garamond",Georgia,serif;color:var(--ink);
-       -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+       -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;
+       -webkit-tap-highlight-color:transparent}
 
   .card{position:relative;width:100%;min-height:100svh;overflow:hidden;
         background:var(--paper) url(paper.webp) repeat;background-size:256px;
         display:flex;flex-direction:column}
+  /* a faint warm vignette, like light falling on paper */
+  .card::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:4;
+        background:radial-gradient(120% 90% at 50% 40%,transparent 60%,rgba(170,120,90,.08) 100%)}
 
-  /* garland of watercolour blooms along the top edge */
-  .garland{position:absolute;left:-2%;top:0;width:104%;aspect-ratio:1500/880;
-           background:url(garland.webp) top center/100% auto no-repeat;
-           transform-origin:50% 0;opacity:0;z-index:1;pointer-events:none;will-change:transform,opacity}
+  .garland{position:absolute;left:-21%;top:-1%;width:142%;aspect-ratio:1000/600;z-index:1;pointer-events:none}
+  .garland img{position:absolute;display:block;height:auto;opacity:0;will-change:transform,opacity;user-select:none;-webkit-user-drag:none}
 
-  /* falling blooms */
-  .fall{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
-  .fall img{position:absolute;left:0;top:0;will-change:transform,opacity;opacity:0;user-select:none}
+  .fall{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;perspective:700px}
+  .fall img{position:absolute;left:0;top:0;opacity:0;will-change:transform,opacity;backface-visibility:visible}
 
-  /* words */
   .words{position:relative;z-index:3;margin-top:auto;text-align:center;
-         padding:0 26px calc(48px + env(safe-area-inset-bottom));}
-  .words > *{opacity:0}
-  .pre{font-style:italic;font-weight:500;font-size:clamp(19px,5.2vw,24px);color:var(--ink-soft);letter-spacing:.02em}
-  .names{font-family:"Ballet",cursive;font-weight:400;color:var(--ink);line-height:1.12;
-         font-size:clamp(46px,13.2vw,66px);margin:4px 0 0}
-  .names .n1,.names .n2{display:block}
-  .names .n1{transform:translateX(-.55em)}
-  .names .n2{margin-top:-.08em;transform:translateX(.35em)}
-  .names .amp{font-size:.7em;color:var(--wine);margin-right:.05em}
-  .event{font-family:"Cormorant SC",serif;font-weight:600;font-size:clamp(19px,5.6vw,25px);
-         letter-spacing:.2em;margin:14px 0 14px;padding-left:.2em}
-  .rule{width:64px;height:1px;margin:0 auto 14px;background:linear-gradient(90deg,transparent,#b98a6c,transparent)}
-  .details{font-weight:500;font-size:clamp(18px,4.9vw,21px);line-height:1.55;letter-spacing:.015em}
-  .details .soft{color:var(--ink-soft)}
-  .map{display:inline-block;margin-top:20px;font-family:"Cormorant SC",serif;font-weight:600;font-size:15px;letter-spacing:.18em;
-       color:var(--wine);text-decoration:none;padding:9px 20px 8px;border:1px solid rgba(138,59,69,.35);border-radius:999px;
-       background:rgba(250,246,240,.7)}
-  .map:active{background:rgba(138,59,69,.08)}
+         padding:0 22px calc(40px + env(safe-area-inset-bottom))}
+  .words .in{opacity:0}
+  .pre{font-style:italic;font-weight:500;font-size:clamp(18px,5vw,23px);color:var(--ink-soft);letter-spacing:.02em}
+  .names{font-family:"Ballet",cursive;font-weight:400;color:var(--ink);line-height:1.08;
+         font-size:clamp(46px,13.2vw,66px);margin:2px 0 0}
+  .names .ln{display:block;padding:.18em .5em .22em;margin:-.18em -.5em -.22em}
+  .names .n1{transform:translateX(-.5em)}
+  .names .n2{margin-top:-.3em;transform:translateX(.3em)}
+  .names .amp{font-size:.7em;color:var(--wine);margin-right:.04em;display:inline-block}
+  .event{font-family:"Cormorant SC",serif;font-weight:600;font-size:clamp(18px,5.4vw,24px);
+         letter-spacing:.2em;margin:12px 0 12px;padding-left:.2em}
+  .rule{width:70px;height:1px;margin:0 auto 12px;background:linear-gradient(90deg,transparent,#b98a6c,transparent);transform:scaleX(0)}
+  .details{font-weight:500;font-size:clamp(17.5px,4.8vw,21px);line-height:1.5;letter-spacing:.015em}
+  .details span{display:block}
+  .details .soft{color:var(--ink-soft);font-style:italic}
+  .details .venue{font-weight:600;margin-top:6px;letter-spacing:.03em}
+  .acts{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:7px;font-family:"Cormorant SC",serif;font-weight:600;font-size:14.5px;letter-spacing:.16em;
+       color:var(--wine);text-decoration:none;padding:9px 18px 8px;border:1px solid rgba(138,59,69,.32);border-radius:999px;
+       background:rgba(250,246,240,.75);transition:background .3s,transform .3s}
+  .btn svg{width:14px;height:14px;flex:none;margin-top:-2px}
+  .btn:active{background:rgba(138,59,69,.08);transform:scale(.97)}
+  .hint{margin-top:16px;font-style:italic;font-size:14px;color:#a8887a;letter-spacing:.04em}
 
-  /* larger screens: a card on a blush backdrop, like a printed invitation */
   @media (min-width:640px) and (min-height:700px){
     html,body{background:var(--blush)}
     body{display:grid;place-items:center;padding:40px 0}
-    .card{width:min(500px,62vh*.72*1.4);min-height:0;aspect-ratio:5/7.4;
-          box-shadow:0 1px 2px rgba(90,50,30,.08),0 18px 50px -12px rgba(120,60,40,.28);}
-    .words{padding-bottom:44px}
-    .names{font-size:62px}
-  }
-  @media (prefers-reduced-motion:reduce){
-    .garland,.words>*{opacity:1!important;transform:none!important}
+    .card{width:min(500px,calc((100vh - 80px) * .68));min-height:0;aspect-ratio:5/7.4;
+          box-shadow:0 1px 2px rgba(90,50,30,.08),0 22px 60px -14px rgba(120,60,40,.3)}
+    .words{padding-bottom:34px}
+    .garland{left:-14%;width:128%}
   }
 </style>
-<noscript><style>.garland,.words>*{opacity:1}</style></noscript>
+<noscript><style>.words .in{opacity:1!important}.rule{transform:none!important}</style></noscript>
 </head>
 <body>
 <main class="card" id="card">
-  <div class="garland" aria-hidden="true"></div>
+  <div class="garland" id="garland" aria-hidden="true"></div>
   <div class="fall" id="fall" aria-hidden="true"></div>
 
-  <section class="words">
-    <p class="pre">join us to celebrate the engagement of</p>
-    <h1 class="names"><span class="n1">Omar</span><span class="n2"><span class="amp">&amp;</span> Yasmeen</span></h1>
-    <p class="event">Engagement Party</p>
-    <div class="rule"></div>
+  <section class="words" id="words">
+    <p class="pre in" data-t="1.5">join us to celebrate the engagement of</p>
+    <h1 class="names" aria-label="Omar &amp; Yasmeen">
+      <span class="ln n1 write" data-t="1.9" data-d="1.15">Omar</span>
+      <span class="ln n2 write" data-t="2.95" data-d="1.45"><span class="amp">&amp;</span> Yasmeen</span>
+    </h1>
+    <p class="event in" data-t="4.2">Engagement Party</p>
+    <div class="rule" id="rule"></div>
     <p class="details">
-      <span id="d-date">[Day, Month Date]</span><br>
-      <span id="d-year">Two Thousand Twenty-Seven</span><br>
-      <span class="soft" id="d-time">at [Seven] o’clock in the evening</span><br>
-      <span id="d-venue">[Venue], [City]</span>
+      <span class="in" data-t="4.55">Friday, the Twenty-Fifth of December</span>
+      <span class="in" data-t="4.7">Two Thousand Twenty-Six</span>
+      <span class="in soft" data-t="4.85">from two until five in the afternoon</span>
+      <span class="in venue" data-t="5.0">The Businessmen’s Club · Al-Qalyubia</span>
     </p>
-    <a class="map" id="d-map" href="https://maps.google.com/?q=Cairo" target="_blank" rel="noopener">View location</a>
+    <div class="acts in" data-t="5.35">
+      <a class="btn" href="https://maps.google.com/?cid=1723240126822834172" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Location</a>
+      <a class="btn" href="omar-yasmeen.ics" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Save the date</a>
+    </div>
   </section>
 </main>
 
 <script>
+const DATA = {"items":[{"s":"hang-sage","k":"h","x":18,"y":10,"w":133.0,"r":6},{"s":"fern","k":"h","x":95,"y":20,"w":109.19999999999999,"r":-5},{"s":"hang-euca","k":"h","x":175,"y":30,"w":98.0,"r":3},{"s":"hang-olive","k":"h","x":262,"y":25,"w":114.8,"r":-4},{"s":"fern2","k":"h","x":340,"y":40,"w":92.39999999999999,"r":7},{"s":"hang-sage2","k":"h","x":418,"y":30,"w":123.19999999999999,"r":-6},{"s":"hang-euca2","k":"h","x":505,"y":45,"w":92.39999999999999,"r":4},{"s":"fern","k":"h","x":585,"y":25,"w":100.8,"r":-8},{"s":"hang-sage","k":"h","x":662,"y":35,"w":128.79999999999998,"r":5},{"s":"hang-euca","k":"h","x":742,"y":30,"w":89.6,"r":-3},{"s":"fern2","k":"h","x":820,"y":40,"w":98.0,"r":6},{"s":"hang-olive","k":"h","x":900,"y":20,"w":120.39999999999999,"r":-5},{"s":"hang-sage2","k":"h","x":985,"y":25,"w":117.6,"r":8},{"s":"berries","k":"h","x":140,"y":95,"w":58,"r":4},{"s":"twig","k":"h","x":222,"y":70,"w":22,"r":-10},{"s":"berries","k":"h","x":470,"y":105,"w":52,"r":-6},{"s":"twig","k":"h","x":630,"y":80,"w":20,"r":12},{"s":"berries","k":"h","x":790,"y":100,"w":56,"r":5},{"s":"twig","k":"h","x":948,"y":90,"w":22,"r":-8},{"s":"leaf-sage","k":"l","x":60,"y":70,"w":150,"r":150},{"s":"leaf-olive","k":"l","x":300,"y":55,"w":140,"r":30},{"s":"leaf-sage","k":"l","x":540,"y":80,"w":140,"r":160},{"s":"leaf-olive","k":"l","x":700,"y":60,"w":150,"r":20},{"s":"leaf-sage","k":"l","x":905,"y":75,"w":150,"r":-15},{"s":"leaf-euca","k":"l","x":420,"y":95,"w":60,"r":0},{"s":"leaf-euca","k":"l","x":860,"y":110,"w":55,"r":0},{"s":"leaf-sage","k":"l","x":180,"y":120,"w":120,"r":200},{"s":"leaf-olive","k":"l","x":990,"y":130,"w":120,"r":150},{"s":"peony-blush","k":"b","x":-10,"y":10,"w":250,"r":10},{"s":"rose-blush","k":"b","x":150,"y":-5,"w":210,"r":0},{"s":"rose-terra","k":"b","x":300,"y":40,"w":190,"r":30},{"s":"peony-mauve","k":"b","x":455,"y":0,"w":240,"r":-20},{"s":"rose-wine","k":"b","x":610,"y":35,"w":205,"r":15},{"s":"peony-blush","k":"b","x":760,"y":-10,"w":240,"r":40},{"s":"rose-mauve","k":"b","x":905,"y":30,"w":215,"r":-10},{"s":"rose-peach","k":"b","x":1020,"y":70,"w":190,"r":0},{"s":"bl-peach","k":"b","x":70,"y":150,"w":100,"r":10},{"s":"anemone","k":"b","x":230,"y":120,"w":105,"r":20},{"s":"rose-peach","k":"b","x":380,"y":140,"w":105,"r":0},{"s":"bl-blush","k":"b","x":530,"y":140,"w":110,"r":-15},{"s":"bl-wine","k":"b","x":680,"y":150,"w":85,"r":20},{"s":"anemone","k":"b","x":830,"y":140,"w":95,"r":40},{"s":"bl-rose","k":"b","x":965,"y":190,"w":92,"r":0},{"s":"rose-terra","k":"b","x":10,"y":200,"w":110,"r":0},{"s":"bl-terra","k":"b","x":300,"y":240,"w":62,"r":0},{"s":"bl-rose","k":"b","x":600,"y":255,"w":56,"r":40},{"s":"bl-wine","k":"b","x":140,"y":300,"w":48,"r":10},{"s":"bl-terra","k":"b","x":870,"y":290,"w":52,"r":0},{"s":"bl-blush","k":"b","x":450,"y":320,"w":46,"r":0}],"fall":["bl-peach","bl-rose","bl-wine","bl-blush","bl-terra","rose-terra","rose-blush","rose-peach","rose-wine","anemone","leaf-sage","leaf-olive","leaf-euca","petal-0-rose","petal-1-blush","petal-2-peach","petal-3-terra","petal-4-wine","petal-5-mauve","petal-6-apricot","petal-7-rose","petal-8-blush","petal-9-peach"],"dims":{"anemone":[418,420],"berries":[173,274],"bl-blush":[420,389],"bl-peach":[392,378],"bl-rose":[396,420],"bl-terra":[362,350],"bl-wine":[371,350],"fern":[200,612],"fern2":[170,520],"hang-euca":[152,640],"hang-euca2":[145,622],"hang-olive":[190,640],"hang-sage":[226,640],"hang-sage2":[312,573],"leaf-euca":[228,211],"leaf-olive":[280,119],"leaf-sage":[280,136],"peony-blush":[417,420],"peony-mauve":[354,420],"petal-0-rose":[132,99],"petal-1-blush":[131,116],"petal-2-peach":[136,102],"petal-3-terra":[98,138],"petal-4-wine":[89,135],"petal-5-mauve":[89,136],"petal-6-apricot":[135,102],"petal-7-rose":[136,90],"petal-8-blush":[101,138],"petal-9-peach":[111,132],"rose-blush":[420,395],"rose-mauve":[420,402],"rose-peach":[420,398],"rose-terra":[408,420],"rose-wine":[420,399],"twig":[57,493]}};
 (() => {
-  const SPRITES = [
-    ['f-bl-peach',1],['f-bl-rose',1],['f-bl-wine',.9],['f-bl-blush',1],['f-bl-terra',.85],
-    ['f-rose-terra',1.15],['f-rose-blush',1.15],['f-rose-apricot',1.05],['f-rose-wine',1.1],
-    ['f-leaf1',1],['f-leaf2',1],['f-bl-rose',.8],['f-bl-peach',.75]
-  ];
+  const card = document.getElementById('card'), gEl = document.getElementById('garland'), layer = document.getElementById('fall');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const card = document.getElementById('card'), layer = document.getElementById('fall');
-  let W = 0, H = 0, G = 0, T = 0;
-  const words = document.querySelector('.words');
-  const measure = () => { W = card.clientWidth; H = card.clientHeight; G = W * 1.04 * 880 / 1500;
-    T = words.offsetTop + 10; };
-  measure(); addEventListener('resize', measure);
-
-  const N = reduce ? 0 : Math.round(Math.min(20, Math.max(12, W / 26)));
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const outCubic = p => 1 - Math.pow(1 - clamp(p), 3);
+  const outQuint = p => 1 - Math.pow(1 - clamp(p), 5);
+  const outBack = p => { p = clamp(p); const c = 1.35; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
   const rand = (a, b) => a + Math.random() * (b - a);
-  const flakes = [];
+  const T0 = performance.now();
+  const wind = t => .6 * Math.sin(t * .23) + .35 * Math.sin(t * .61 + 1.3) + .15 * Math.sin(t * 1.7 + .4);
 
-  function reset(f, t0, prefill) {
-    const [name, k] = SPRITES[(Math.random() * SPRITES.length) | 0];
-    if (!f.el.src.endsWith(name + '.webp')) f.el.src = name + '.webp';
-    const small = /leaf/.test(name);
-    f.size = (small ? rand(26, 44) : rand(20, 46)) * k * Math.min(1.25, Math.max(.9, W / 400));
-    f.el.style.width = f.size + 'px';
-    f.x0 = rand(-.04, 1.0) * W;
-    f.y0 = rand(.12, .55) * G;            // they let go from inside the garland
-    // flowers that drift over the centre settle before the words; the ones at the edges fall all the way
-    const edge = f.x0 < W * .13 || f.x0 > W * .87;
-    f.y1 = edge ? H + 60 : Math.max(G * 1.1, T + rand(-30, 20));
-    f.dur = rand(15, 26) * 1000 * ((f.y1 - f.y0) / 700) ** .6;
-    f.amp = rand(14, 42); f.freq = rand(.6, 1.3); f.ph = rand(0, 6.28);
-    f.rot0 = rand(0, 360); f.spin = rand(-70, 70); f.tilt = rand(8, 26);
-    f.t0 = t0 - (prefill ? rand(0, f.dur * .85) : rand(0, 4000) * -1);
-    f.peak = rand(.8, .97);
+  /* ---------- live garland ---------- */
+  const items = DATA.items.map((e, i) => {
+    const img = new Image(); img.alt = ''; img.decoding = 'async'; img.draggable = false;
+    img.src = 'img/' + e.s + '.webp';
+    const [dw, dh] = DATA.dims[e.s];
+    const hU = e.w * dh / dw;
+    img.style.width = (e.w / 10) + '%';
+    img.style.left = ((e.x - e.w / 2) / 10) + '%';
+    img.style.top = (e.k === 'h' ? e.y : e.y - hU / 2) / 6 + '%';
+    img.style.transformOrigin = e.k === 'h' ? '50% 1%' : '50% 50%';
+    gEl.appendChild(img);
+    const dist = Math.abs(e.x - 500) / 500;
+    const big = e.k === 'b' && e.w >= 180;
+    const delay = e.k === 'h' ? .05 + dist * .35 + Math.random() * .25
+                : e.k === 'l' ? .45 + dist * .4 + Math.random() * .2
+                : big ? .6 + dist * .55 + Math.random() * .15
+                : 1.05 + dist * .5 + Math.random() * .25;
+    return { e, img, delay, dur: e.k === 'h' ? 1.7 : e.k === 'l' ? 1.1 : 1.35,
+             amp: e.k === 'h' ? rand(1.6, 3.2) * (e.w > 100 ? .8 : 1.1) : e.k === 'l' ? rand(.8, 1.6) : rand(.5, 1.2),
+             ph: rand(0, 6.28), fr: rand(.45, .8), spin0: rand(-70, -35) };
+  });
+  function drawGarland(t) {
+    const w = wind(t);
+    for (const it of items) {
+      const p = (t - it.delay) / it.dur;
+      const sway = Math.sin(t * it.fr + it.ph) * it.amp + w * it.amp * .9;
+      const live = clamp((t - it.delay - it.dur * .6) / 1.2);          // sway eases in after the bloom
+      const r = it.e.r + sway * live;
+      if (it.e.k === 'h') {
+        const g = outQuint(p);
+        it.img.style.opacity = clamp(p * 3);
+        it.img.style.transform = `rotate(${r}deg) scaleY(${.05 + .95 * g}) scaleX(${.7 + .3 * g})`;
+      } else {
+        const g = outBack(p), o = clamp(p * 2.2);
+        const s = .12 + .88 * g, spin = (1 - outCubic(p)) * it.spin0;
+        const breathe = 1 + Math.sin(t * .9 + it.ph) * .008 * live;
+        it.img.style.opacity = o;
+        it.img.style.transform = `rotate(${r + spin}deg) scale(${s * breathe})`;
+      }
+    }
   }
+
+  /* ---------- the words ---------- */
+  const ins = [...document.querySelectorAll('.words .in')].map(el => ({ el, t: +el.dataset.t }));
+  const writes = [...document.querySelectorAll('.write')].map(el => ({ el, t: +el.dataset.t, d: +el.dataset.d }));
+  const rule = document.getElementById('rule');
+  const MASK = 'linear-gradient(100deg,#000 0%,#000 44%,rgba(0,0,0,.35) 50%,transparent 56%,transparent 100%)';
+  writes.forEach(w => { const s = w.el.style; s.webkitMaskImage = s.maskImage = MASK; s.webkitMaskSize = s.maskSize = '300% 100%';
+                        s.webkitMaskRepeat = s.maskRepeat = 'no-repeat'; s.webkitMaskPosition = s.maskPosition = '100% 0'; });
+  function drawWords(t) {
+    for (const i of ins) {
+      if (i.done) continue;
+      const q = outCubic((t - i.t) / 1.3);
+      i.el.style.opacity = q; i.el.style.transform = q < 1 ? `translateY(${(1 - q) * 9}px)` : '';
+      if (q >= 1) i.done = true;
+    }
+    for (const w of writes) {
+      if (w.done) continue;
+      const q = clamp((t - w.t) / w.d);
+      const e = q < .5 ? 2 * q * q : 1 - Math.pow(-2 * q + 2, 2) / 2;         // pen speeds up, then slows
+      const pos = (100 - e * 100).toFixed(2) + '% 0';
+      w.el.style.webkitMaskPosition = w.el.style.maskPosition = pos;
+      if (q >= 1) { w.done = true; w.el.style.webkitMaskImage = w.el.style.maskImage = 'none'; }
+    }
+    rule.style.transform = `scaleX(${outCubic((t - 4.4) / 1.1)})`;
+  }
+
+  /* ---------- falling blooms ---------- */
+  let W = 0, H = 0, GW = 0, GL = 0, TXT = 0;
+  const words = document.getElementById('words');
+  const measure = () => { W = card.clientWidth; H = card.clientHeight; GW = gEl.offsetWidth; GL = gEl.offsetLeft; TXT = words.offsetTop + 8; };
+  measure(); addEventListener('resize', measure);
+  const sources = DATA.items.filter(e => e.k === 'b');
+  const visible = () => sources.filter(e => { const x = GL + e.x / 1000 * GW; return x > -10 && x < W + 10; });
+  const petals = DATA.fall.filter(s => s.startsWith('petal'));
+  const blooms = DATA.fall.filter(s => s.startsWith('bl-') || s === 'anemone');
+  const roses = DATA.fall.filter(s => s.startsWith('rose'));
+  const leaves = DATA.fall.filter(s => s.startsWith('leaf'));
+  const pick = a => a[(Math.random() * a.length) | 0];
+  function choose() {
+    const r = Math.random();
+    if (r < .52) return [pick(petals), rand(13, 22)];
+    if (r < .8) return [pick(blooms), rand(22, 36)];
+    if (r < .9) return [pick(roses), rand(26, 38)];
+    return [pick(leaves), rand(24, 36)];
+  }
+  const flakes = [];
+  function launch(f, now, fromX) {
+    const [s, sz] = choose();
+    if (!f.el.src.endsWith('/' + s + '.webp')) f.el.src = 'img/' + s + '.webp';
+    f.z = rand(.72, 1.22);
+    f.size = sz * f.z * clamp(W / 400, .9, 1.25);
+    f.el.style.width = f.size + 'px';
+    const src = fromX == null ? pick(visible()) : sources.reduce((b, e) => Math.abs(GL + e.x / 1000 * GW - fromX) < Math.abs(GL + b.x / 1000 * GW - fromX) ? e : b);
+    const u = GW / 1000;
+    f.x0 = GL + src.x * u + rand(-.35, .35) * src.w * u;
+    f.y0 = src.y * u * 1.0 + rand(-.2, .3) * src.w * u * .6 + 10;
+    const edge = f.x0 < W * .13 || f.x0 > W * .87;
+    f.y1 = edge ? H + 50 : Math.max(f.y0 + 120, TXT + rand(-40, 10));
+    f.dur = (f.y1 - f.y0) / (rand(26, 40) * f.z) * 1000;              // px per second, nearer = faster
+    f.amp = rand(10, 34); f.fr = rand(.7, 1.4); f.ph = rand(0, 6.28);
+    f.rz0 = rand(0, 360); f.rzs = rand(-55, 55);
+    f.fx = rand(1.2, 2.4); f.fy = rand(.8, 1.9); f.ax = rand(25, 65); f.ay = rand(20, 55);
+    f.t0 = now; f.peak = .72 + .28 * clamp((f.z - .72) / .5);
+  }
+  const N = reduce ? 0 : Math.round(clamp(W / 20, 16, 24));
   for (let i = 0; i < N; i++) {
     const el = new Image(); el.alt = ''; el.decoding = 'async'; layer.appendChild(el);
-    const f = { el }; reset(f, performance.now() + 2200, false); f.t0 = performance.now() + 1800 + i * 380; flakes.push(f);
+    const f = { el }; launch(f, T0, null); f.t0 = T0 + 1700 + i * 330 + rand(0, 300); flakes.push(f);
   }
-  // reveal: garland drops in, then the words rise one by one
-  const garland = document.querySelector('.garland');
-  const parts = [...words.children];
-  const DELAYS = [1.3, 1.6, 2.0, 2.1, 2.3, 2.6];
-  const out = p => 1 - Math.pow(1 - Math.min(1, Math.max(0, p)), 3);
-  const start = performance.now();
-  function reveal(now) {
-    const t = (now - start) / 1000;
-    const g = out((t - .15) / 2.4);
-    garland.style.opacity = g;
-    garland.style.transform = `translateY(${(1 - g) * -14}%) rotate(${Math.sin(t / 9 * Math.PI) * .25 * Math.min(1, Math.max(0, t - 2.4))}deg)`;
-    parts.forEach((el, i) => {
-      const q = out((t - (DELAYS[i] ?? 2.6)) / 1.4);
-      el.style.opacity = q; el.style.transform = q < 1 ? `translateY(${(1 - q) * 10}px)` : '';
-    });
-  }
-  const ease = p => p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
-  function tick(now) {
-    reveal(now);
-    for (const f of flakes) {
-      let p = (now - f.t0) / f.dur;
-      if (p < 0) { f.el.style.opacity = 0; continue; }
-      if (p >= 1) { reset(f, now, false); f.t0 = now; continue; }
-      const s = (now - f.t0) / 1000;
-      // gentle acceleration then a floating glide
-      const y = f.y0 + (f.y1 - f.y0) * (p * .82 + ease(p) * .18);
-      const x = f.x0 + Math.sin(s * f.freq + f.ph) * f.amp * Math.min(1, p * 6) + p * 18;
-      const r = f.rot0 + f.spin * s + Math.sin(s * f.freq + f.ph) * f.tilt;
-      const flip = .78 + .22 * Math.cos(s * f.freq * 1.3 + f.ph);   // subtle 3D turn
-      let o = Math.min(1, p / .06);
-      if (p > .7) o *= Math.max(0, (1 - p) / .3);
-      f.el.style.opacity = (o * f.peak).toFixed(3);
-      f.el.style.transform = `translate3d(${x - f.size / 2}px,${y - f.size / 2}px,0) rotate(${r}deg) scaleY(${flip})`;
+  // touch the card and a few blooms let go
+  card.addEventListener('pointerdown', ev => {
+    if (reduce || ev.target.closest('a')) return;
+    const r = card.getBoundingClientRect(), x = ev.clientX - r.left;
+    for (let i = 0; i < 6; i++) {
+      const el = new Image(); el.alt = ''; layer.appendChild(el);
+      const f = { el, temp: true }; launch(f, performance.now() + i * 90, x + rand(-60, 60)); f.y0 = rand(30, 110); flakes.push(f);
     }
-    requestAnimationFrame(tick);
+  });
+  function drawFall(now, t) {
+    const w = wind(t);
+    for (let i = flakes.length - 1; i >= 0; i--) {
+      const f = flakes[i];
+      const p = (now - f.t0) / f.dur;
+      if (p < 0) { f.el.style.opacity = 0; continue; }
+      if (p >= 1) {
+        if (f.temp) { f.el.remove(); flakes.splice(i, 1); continue; }
+        launch(f, now, null); continue;
+      }
+      const s = (now - f.t0) / 1000;
+      const y = f.y0 + (f.y1 - f.y0) * (p * .85 + (p * p) * .15);
+      const x = f.x0 + Math.sin(s * f.fr + f.ph) * f.amp * clamp(p * 5) + w * 22 * f.z * p * 2 + p * 14;
+      const rz = f.rz0 + f.rzs * s + Math.sin(s * f.fr + f.ph) * 18;
+      const rx = Math.sin(s * f.fx + f.ph) * f.ax, ry = Math.cos(s * f.fy + f.ph * 1.7) * f.ay;   // flutter
+      let o = clamp(p / .07);
+      if (p > .72) o *= clamp((1 - p) / .28);
+      f.el.style.opacity = (o * f.peak).toFixed(3);
+      f.el.style.transform = `translate3d(${(x - f.size / 2).toFixed(1)}px,${(y - f.size / 2).toFixed(1)}px,0) rotate(${rz.toFixed(1)}deg) rotateX(${rx.toFixed(1)}deg) rotateY(${ry.toFixed(1)}deg)`;
+    }
   }
-  if (reduce) { garland.style.opacity = 1; parts.forEach(el => el.style.opacity = 1); }
-  else requestAnimationFrame(tick);
+
+  function frame(now) {
+    const t = (now - T0) / 1000;
+    drawGarland(t); drawWords(t); drawFall(now, t);
+    requestAnimationFrame(frame);
+  }
+  if (reduce) { drawGarland(99); drawWords(99); }
+  else requestAnimationFrame(frame);
 })();
 </script>
 </body>

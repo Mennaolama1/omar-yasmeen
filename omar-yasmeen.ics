@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Omar and Yasmeen//Engagement//EN
+BEGIN:VEVENT
+UID:omar-yasmeen-engagement-20261225@mennaolama1.github.io
+DTSTAMP:20261219T000000Z
+DTSTART:20261225T120000Z
+DTEND:20261225T150000Z
+SUMMARY:Omar & Yasmeen · Engagement Party
+LOCATION:The Businessmen's Club (نادي رجال الأعمال)\, Al-Qalyubia
+URL:https://maps.google.com/?cid=1723240126822834172
+END:VEVENT
+END:VCALENDAR
