@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Omar &amp; Yasmeen · Engagement</title>
+<meta name="description" content="Join us to celebrate the engagement of Omar &amp; Yasmeen">
+<meta property="og:title" content="Omar &amp; Yasmeen · Engagement Party">
+<meta property="og:description" content="Join us to celebrate the engagement of Omar &amp; Yasmeen">
+<meta property="og:image" content="https://mennaolama1.github.io/omar-yasmeen/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf6f0">
+<link rel="icon" href="f-bl-rose.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+SC:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="garland.webp">
+<style>
+  :root{
+    --ink:#5b3a28; --ink-soft:#7a5642; --wine:#8a3b45;
+    --paper:#faf6f0; --blush:#f4dccf;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--paper)}
+  body{min-height:100svh;font-family:"Cormorant Garamond",Georgia,serif;color:var(--ink);
+       -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+
+  .card{position:relative;width:100%;min-height:100svh;overflow:hidden;
+        background:var(--paper) url(paper.webp) repeat;background-size:256px;
+        display:flex;flex-direction:column}
+
+  /* garland of watercolour blooms along the top edge */
+  .garland{position:absolute;left:-2%;top:0;width:104%;aspect-ratio:1500/880;
+           background:url(garland.webp) top center/100% auto no-repeat;
+           transform-origin:50% 0;opacity:0;transform:translateY(-14%);
+           animation:drop 2.4s cubic-bezier(.2,.7,.2,1) .15s forwards, sway 9s ease-in-out 2.6s infinite alternate;
+           z-index:1;pointer-events:none}
+  @keyframes drop{to{opacity:1;transform:none}}
+  @keyframes sway{from{transform:rotate(-.25deg)}to{transform:rotate(.25deg)}}
+
+  /* falling blooms */
+  .fall{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+  .fall img{position:absolute;left:0;top:0;will-change:transform,opacity;opacity:0;user-select:none}
+
+  /* words */
+  .words{position:relative;z-index:3;margin-top:auto;text-align:center;
+         padding:0 26px calc(48px + env(safe-area-inset-bottom));}
+  .words > *{opacity:0;transform:translateY(10px);animation:rise 1.4s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .pre{font-style:italic;font-weight:500;font-size:clamp(19px,5.2vw,24px);color:var(--ink-soft);letter-spacing:.02em;animation-delay:1.3s!important}
+  .names{font-family:"Ballet",cursive;font-weight:400;color:var(--ink);line-height:1.12;
+         font-size:clamp(46px,13.2vw,66px);margin:4px 0 0;animation-delay:1.6s!important}
+  .names .n1,.names .n2{display:block}
+  .names .n1{transform:translateX(-.55em)}
+  .names .n2{margin-top:-.08em;transform:translateX(.35em)}
+  .names .amp{font-size:.7em;color:var(--wine);margin-right:.05em}
+  .event{font-family:"Cormorant SC",serif;font-weight:600;font-size:clamp(19px,5.6vw,25px);
+         letter-spacing:.2em;margin:14px 0 14px;padding-left:.2em;animation-delay:2s!important}
+  .rule{width:64px;height:1px;margin:0 auto 14px;background:linear-gradient(90deg,transparent,#b98a6c,transparent);animation-delay:2.1s!important}
+  .details{font-weight:500;font-size:clamp(18px,4.9vw,21px);line-height:1.55;letter-spacing:.015em;animation-delay:2.3s!important}
+  .details .soft{color:var(--ink-soft)}
+  .map{display:inline-block;margin-top:20px;font-family:"Cormorant SC",serif;font-weight:600;font-size:15px;letter-spacing:.18em;
+       color:var(--wine);text-decoration:none;padding:9px 20px 8px;border:1px solid rgba(138,59,69,.35);border-radius:999px;
+       background:rgba(250,246,240,.7);animation-delay:2.6s!important}
+  .map:active{background:rgba(138,59,69,.08)}
+
+  /* larger screens: a card on a blush backdrop, like a printed invitation */
+  @media (min-width:640px) and (min-height:700px){
+    html,body{background:var(--blush)}
+    body{display:grid;place-items:center;padding:40px 0}
+    .card{width:min(500px,62vh*.72*1.4);min-height:0;aspect-ratio:5/7.4;
+          box-shadow:0 1px 2px rgba(90,50,30,.08),0 18px 50px -12px rgba(120,60,40,.28);}
+    .words{padding-bottom:44px}
+    .names{font-size:62px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .garland,.words>*{animation:none;opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+<main class="card" id="card">
+  <div class="garland" aria-hidden="true"></div>
+  <div class="fall" id="fall" aria-hidden="true"></div>
+
+  <section class="words">
+    <p class="pre">join us to celebrate the engagement of</p>
+    <h1 class="names"><span class="n1">Omar</span><span class="n2"><span class="amp">&amp;</span> Yasmeen</span></h1>
+    <p class="event">Engagement Party</p>
+    <div class="rule"></div>
+    <p class="details">
+      <span id="d-date">[Day, Month Date]</span><br>
+      <span id="d-year">Two Thousand Twenty-Seven</span><br>
+      <span class="soft" id="d-time">at [Seven] o’clock in the evening</span><br>
+      <span id="d-venue">[Venue], [City]</span>
+    </p>
+    <a class="map" id="d-map" href="https://maps.google.com/?q=Cairo" target="_blank" rel="noopener">View location</a>
+  </section>
+</main>
+
+<script>
+(() => {
+  const SPRITES = [
+    ['f-bl-peach',1],['f-bl-rose',1],['f-bl-wine',.9],['f-bl-blush',1],['f-bl-terra',.85],
+    ['f-rose-terra',1.15],['f-rose-blush',1.15],['f-rose-apricot',1.05],['f-rose-wine',1.1],
+    ['f-leaf1',1],['f-leaf2',1],['f-bl-rose',.8],['f-bl-peach',.75]
+  ];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const card = document.getElementById('card'), layer = document.getElementById('fall');
+  let W = 0, H = 0, G = 0, T = 0;
+  const words = document.querySelector('.words');
+  const measure = () => { W = card.clientWidth; H = card.clientHeight; G = W * 1.04 * 880 / 1500;
+    T = words.offsetTop + 10; };
+  measure(); addEventListener('resize', measure);
+
+  const N = reduce ? 0 : Math.round(Math.min(20, Math.max(12, W / 26)));
+  const rand = (a, b) => a + Math.random() * (b - a);
+  const flakes = [];
+
+  function reset(f, t0, prefill) {
+    const [name, k] = SPRITES[(Math.random() * SPRITES.length) | 0];
+    if (!f.el.src.endsWith(name + '.webp')) f.el.src = name + '.webp';
+    const small = /leaf/.test(name);
+    f.size = (small ? rand(26, 44) : rand(20, 46)) * k * Math.min(1.25, Math.max(.9, W / 400));
+    f.el.style.width = f.size + 'px';
+    f.x0 = rand(-.04, 1.0) * W;
+    f.y0 = rand(.12, .55) * G;            // they let go from inside the garland
+    // flowers that drift over the centre settle before the words; the ones at the edges fall all the way
+    const edge = f.x0 < W * .13 || f.x0 > W * .87;
+    f.y1 = edge ? H + 60 : Math.max(G * 1.1, T + rand(-30, 20));
+    f.dur = rand(15, 26) * 1000 * ((f.y1 - f.y0) / 700) ** .6;
+    f.amp = rand(14, 42); f.freq = rand(.6, 1.3); f.ph = rand(0, 6.28);
+    f.rot0 = rand(0, 360); f.spin = rand(-70, 70); f.tilt = rand(8, 26);
+    f.t0 = t0 - (prefill ? rand(0, f.dur * .85) : rand(0, 4000) * -1);
+    f.peak = rand(.8, .97);
+  }
+  for (let i = 0; i < N; i++) {
+    const el = new Image(); el.alt = ''; el.decoding = 'async'; layer.appendChild(el);
+    const f = { el }; reset(f, performance.now() + 2200, false); f.t0 = performance.now() + 1800 + i * 380; flakes.push(f);
+  }
+  const ease = p => p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+  function tick(now) {
+    for (const f of flakes) {
+      let p = (now - f.t0) / f.dur;
+      if (p < 0) { f.el.style.opacity = 0; continue; }
+      if (p >= 1) { reset(f, now, false); f.t0 = now; continue; }
+      const s = (now - f.t0) / 1000;
+      // gentle acceleration then a floating glide
+      const y = f.y0 + (f.y1 - f.y0) * (p * .82 + ease(p) * .18);
+      const x = f.x0 + Math.sin(s * f.freq + f.ph) * f.amp * Math.min(1, p * 6) + p * 18;
+      const r = f.rot0 + f.spin * s + Math.sin(s * f.freq + f.ph) * f.tilt;
+      const flip = .78 + .22 * Math.cos(s * f.freq * 1.3 + f.ph);   // subtle 3D turn
+      let o = Math.min(1, p / .06);
+      if (p > .7) o *= Math.max(0, (1 - p) / .3);
+      f.el.style.opacity = (o * f.peak).toFixed(3);
+      f.el.style.transform = `translate3d(${x - f.size / 2}px,${y - f.size / 2}px,0) rotate(${r}deg) scaleY(${flip})`;
+    }
+    requestAnimationFrame(tick);
+  }
+  if (N) requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
